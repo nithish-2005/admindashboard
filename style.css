@@ -957,3 +957,447 @@ tbody tr:hover {
 
 }
 
+
+/* =========================================================
+   RESPONSIVE IMPROVEMENTS
+   These rules override the earlier responsive rules below.
+========================================================= */
+
+/* Prevent accidental page-wide horizontal scrolling */
+html {
+    width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-width: 320px;
+    overflow-x: hidden;
+}
+
+.dashboard,
+.main-content,
+.dashboard-content,
+.middle-section,
+.panel,
+.table-container {
+    min-width: 0;
+}
+
+/* Tablet: keep the sidebar usable and reduce content spacing */
+@media (max-width: 1000px) {
+    .sidebar {
+        width: 205px;
+        min-width: 205px;
+        padding: 22px 14px;
+    }
+
+    .dashboard-content {
+        padding: 24px 20px;
+    }
+
+    .header {
+        padding: 18px 20px;
+    }
+
+    .summary-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .middle-section {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* Mobile and small tablets: convert sidebar into a compact top navigation */
+@media (max-width: 768px) {
+    .dashboard {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        padding: 14px 16px 10px;
+        border-radius: 0;
+    }
+
+    .logo {
+        gap: 10px;
+        margin-bottom: 14px;
+    }
+
+    .logo-icon {
+        width: 42px;
+        height: 42px;
+        flex: 0 0 42px;
+        font-size: 22px;
+    }
+
+    .logo h2 {
+        font-size: 20px;
+    }
+
+    .menu-title,
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .sidebar .navigation {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        width: 100%;
+        gap: 8px;
+        margin: 0;
+        padding: 2px 0 8px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        white-space: nowrap;
+        scrollbar-width: thin;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .sidebar .navigation a {
+        flex: 0 0 auto;
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        padding: 10px 13px;
+        border-radius: 9px;
+        font-size: 13px;
+        white-space: nowrap;
+        transform: none;
+    }
+
+    .sidebar .navigation a:hover {
+        transform: none;
+    }
+
+    .sidebar .navigation a span {
+        display: inline;
+        font-size: 15px;
+    }
+
+    .header {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+        padding: 20px 18px;
+    }
+
+    .welcome h2 {
+        font-size: 20px;
+        line-height: 1.3;
+    }
+
+    .welcome p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .header-right {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto auto;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .search-box {
+        width: 100%;
+        min-width: 0;
+        padding: 11px 12px;
+    }
+
+    .search-box input {
+        width: 100%;
+        min-width: 0;
+        font-size: 14px;
+    }
+
+    .notification {
+        width: 42px;
+        height: 42px;
+        padding: 0;
+    }
+
+    .profile {
+        gap: 0;
+    }
+
+    .profile img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .profile-info {
+        display: none;
+    }
+
+    .dashboard-content {
+        width: 100%;
+        padding: 22px 16px;
+    }
+
+    .page-heading {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .page-heading h2 {
+        font-size: 23px;
+    }
+
+    .page-heading p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .report-btn {
+        width: 100%;
+        min-height: 46px;
+        font-size: 14px;
+    }
+
+    .summary-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        margin-bottom: 20px;
+    }
+
+    .card {
+        min-width: 0;
+        padding: 17px;
+        border-radius: 13px;
+    }
+
+    .card-top {
+        gap: 8px;
+        margin-bottom: 15px;
+        font-size: 12px;
+    }
+
+    .card-icon {
+        width: 36px;
+        height: 36px;
+        flex: 0 0 36px;
+        font-size: 18px;
+    }
+
+    .card h2 {
+        overflow-wrap: anywhere;
+        font-size: clamp(19px, 4.5vw, 24px);
+    }
+
+    .card p {
+        font-size: 10px;
+        line-height: 1.5;
+    }
+
+    .middle-section {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+        margin-bottom: 20px;
+    }
+
+    .panel {
+        width: 100%;
+        min-width: 0;
+        padding: 18px 15px;
+        border-radius: 13px;
+    }
+
+    .panel-heading {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .panel-heading h3 {
+        font-size: 16px;
+    }
+
+    .panel-heading select {
+        max-width: 100%;
+        font-size: 12px;
+    }
+
+    .chart {
+        width: 100%;
+        height: 210px;
+        gap: 8px;
+    }
+
+    .chart-value {
+        flex: 0 0 35px;
+        font-size: 9px;
+    }
+
+    .bars {
+        gap: 5px;
+    }
+
+    .bar {
+        width: 65%;
+        min-width: 10px;
+    }
+
+    .bar-item small {
+        font-size: 9px;
+    }
+
+    .activity-item {
+        gap: 10px;
+    }
+
+    .activity-item > div:last-child {
+        min-width: 0;
+    }
+
+    .activity-item h4,
+    .activity-item p {
+        overflow-wrap: anywhere;
+        line-height: 1.45;
+    }
+
+    .transactions {
+        margin-bottom: 20px;
+    }
+
+    .table-container {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+        width: 650px;
+        min-width: 650px;
+    }
+
+    .footer {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        padding: 18px 14px;
+        text-align: center;
+        line-height: 1.5;
+    }
+}
+
+/* Narrow phones */
+@media (max-width: 480px) {
+    .sidebar {
+        padding: 12px 12px 8px;
+    }
+
+    .logo {
+        margin-bottom: 12px;
+    }
+
+    .logo h2 {
+        font-size: 19px;
+    }
+
+    .header {
+        padding: 18px 14px;
+    }
+
+    .header-right {
+        grid-template-columns: minmax(0, 1fr) 40px 40px;
+        gap: 8px;
+    }
+
+    .search-box {
+        padding: 10px;
+    }
+
+    .search-box span {
+        font-size: 19px;
+    }
+
+    .notification,
+    .profile img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .dashboard-content {
+        padding: 20px 13px;
+    }
+
+    .summary-cards {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 13px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .card h2 {
+        font-size: 25px;
+    }
+
+    .panel {
+        padding: 16px 12px;
+    }
+
+    .chart {
+        height: 190px;
+    }
+
+    .panel-heading a {
+        font-size: 11px;
+    }
+}
+
+/* Extra-small phones */
+@media (max-width: 360px) {
+    .sidebar .navigation a {
+        padding: 9px 11px;
+        font-size: 12px;
+    }
+
+    .welcome h2 {
+        font-size: 18px;
+    }
+
+    .welcome p {
+        font-size: 12px;
+    }
+
+    .card h2 {
+        font-size: 22px;
+    }
+
+    .chart-value {
+        flex-basis: 31px;
+        font-size: 8px;
+    }
+}
+
+/* Respect reduced-motion accessibility preferences */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
