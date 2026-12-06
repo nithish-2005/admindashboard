@@ -16,25 +16,25 @@
             </div>
             <div class="menu-title">MAIN MENU</div>
             <nav class="navigation">
-                <a href="#" class="active">
+                <a href="#dashboard" data-page="dashboard" class="active">
                     <span>▦</span> Dashboard</a>
-                <a href="#">
+                <a href="#analytics" data-page="analytics">
                     <span>▤</span> Analytics
                 </a>
-                <a href="#">
+                <a href="#orders" data-page="orders">
                     <span>🛒</span> Orders
                 </a>
-                <a href="#">
+                <a href="#customers" data-page="customers">
                     <span>♙</span> Customers
                 </a>
-                <a href="#">
+                <a href="#products" data-page="products">
                     <span>▧</span> Products
                 </a>
-                <a href="#">
+                <a href="#settings" data-page="settings">
                     <span>⚙</span> Settings
                 </a>
-            <a href="#"><span>?</span> Help Center</a>
-                <a href="#"><span>↪</span> Logout</a>
+            <a href="#help" data-page="help"><span>?</span> Help Center</a>
+                <a href="#logout" data-page="logout"><span>↪</span> Logout</a>
             </nav>
             <div class="sidebar-bottom">
                 <p>Admin Dashboard</p>
@@ -68,7 +68,7 @@
                 </div>
             </header>
             <!-- Dashboard Content -->
-            <section class="dashboard-content">
+            <section class="dashboard-content app-page" data-view="dashboard">
                 <!-- Page Heading -->
                 <div class="page-heading">
                     <div>
@@ -311,6 +311,137 @@
                     </div>
                 </div>
             </section>
+
+            <!-- Analytics page -->
+            <section class="dashboard-content app-page" data-view="analytics" hidden>
+                <div class="page-heading">
+                    <div><h2>Analytics</h2><p>Understand your store performance at a glance.</p></div>
+                    <button class="report-btn" type="button" onclick="window.print()">↓ Export overview</button>
+                </div>
+                <div class="summary-cards">
+                    <div class="card"><div class="card-top"><span>Website visitors</span><div class="card-icon blue">◉</div></div><h2>28,450</h2><p><span>↑ 18.4%</span> compared to last month</p></div>
+                    <div class="card"><div class="card-top"><span>Conversion rate</span><div class="card-icon purple">%</div></div><h2>4.8%</h2><p><span>↑ 0.6%</span> compared to last month</p></div>
+                    <div class="card"><div class="card-top"><span>Average order</span><div class="card-icon orange">₹</div></div><h2>₹1,840</h2><p><span>↑ 7.2%</span> compared to last month</p></div>
+                    <div class="card"><div class="card-top"><span>Returning users</span><div class="card-icon green">↻</div></div><h2>32.6%</h2><p><span>↑ 4.1%</span> compared to last month</p></div>
+                </div>
+                <div class="panel">
+                    <div class="panel-heading"><div><h3>Traffic sources</h3><p>Where your visitors come from · sample data</p></div><span class="status completed">Last 30 days</span></div>
+                    <div class="mock-bars">
+                        <div class="mock-bar-row"><span>Direct</span><div class="mock-track"><i style="width:82%"></i></div><b>8,240</b></div>
+                        <div class="mock-bar-row"><span>Search</span><div class="mock-track"><i style="width:68%"></i></div><b>6,810</b></div>
+                        <div class="mock-bar-row"><span>Social</span><div class="mock-track"><i style="width:45%"></i></div><b>4,520</b></div>
+                        <div class="mock-bar-row"><span>Referral</span><div class="mock-track"><i style="width:29%"></i></div><b>2,940</b></div>
+                    </div>
+                </div>
+                <div class="panel"><div class="panel-heading"><div><h3>Top performing products</h3><p>By sales this month</p></div></div>
+                    <div class="table-container"><table><thead><tr><th>Product</th><th>Units sold</th><th>Revenue</th><th>Trend</th></tr></thead><tbody>
+                    <tr><td>Wireless Headphones</td><td>186</td><td>₹2,78,814</td><td><span class="status completed">+18%</span></td></tr>
+                    <tr><td>Smart Watch</td><td>142</td><td>₹2,12,858</td><td><span class="status completed">+12%</span></td></tr>
+                    <tr><td>Bluetooth Speaker</td><td>98</td><td>₹98,902</td><td><span class="status pending">+3%</span></td></tr>
+                    </tbody></table></div>
+                </div>
+            </section>
+
+            <!-- Orders page -->
+            <section class="dashboard-content app-page" data-view="orders" hidden>
+                <div class="page-heading"><div><h2>Orders</h2><p>Manage recent customer orders.</p></div><button class="report-btn" type="button">＋ Add order</button></div>
+                <div class="summary-cards">
+                    <div class="card"><div class="card-top"><span>Total orders</span><div class="card-icon blue">▤</div></div><h2>1,250</h2><p>All orders received</p></div>
+                    <div class="card"><div class="card-top"><span>Processing</span><div class="card-icon orange">◷</div></div><h2>86</h2><p>Awaiting dispatch</p></div>
+                    <div class="card"><div class="card-top"><span>Delivered</span><div class="card-icon green">✓</div></div><h2>1,102</h2><p>Successfully delivered</p></div>
+                    <div class="card"><div class="card-top"><span>Cancelled</span><div class="card-icon purple">×</div></div><h2>62</h2><p>Cancelled orders</p></div>
+                </div>
+                <div class="panel"><div class="panel-heading"><div><h3>All orders</h3><p>Example order records · sample data</p></div><span class="status pending">5 recent records</span></div>
+                    <div class="table-container"><table><thead><tr><th>Order ID</th><th>Customer</th><th>Date</th><th>Items</th><th>Amount</th><th>Status</th></tr></thead><tbody>
+                    <tr><td>#ORD1025</td><td>Rahul Kumar</td><td>04 Dec 2026</td><td>2</td><td>₹12,500</td><td><span class="status completed">Completed</span></td></tr>
+                    <tr><td>#ORD1024</td><td>Anjali Sharma</td><td>03 Dec 2026</td><td>1</td><td>₹8,200</td><td><span class="status pending">Pending</span></td></tr>
+                    <tr><td>#ORD1023</td><td>Vijay Kumar</td><td>03 Dec 2026</td><td>3</td><td>₹5,600</td><td><span class="status completed">Completed</span></td></tr>
+                    <tr><td>#ORD1022</td><td>Priya Menon</td><td>02 Dec 2026</td><td>1</td><td>₹3,900</td><td><span class="status cancelled">Cancelled</span></td></tr>
+                    <tr><td>#ORD1021</td><td>Arun Kumar</td><td>01 Dec 2026</td><td>2</td><td>₹9,750</td><td><span class="status completed">Completed</span></td></tr>
+                    </tbody></table></div>
+                </div>
+            </section>
+
+            <!-- Customers page -->
+            <section class="dashboard-content app-page" data-view="customers" hidden>
+                <div class="page-heading"><div><h2>Customers</h2><p>Customer directory and engagement overview.</p></div><button class="report-btn" type="button">＋ Add customer</button></div>
+                <div class="summary-cards">
+                    <div class="card"><div class="card-top"><span>Total customers</span><div class="card-icon blue">♙</div></div><h2>850</h2><p><span>↑ 5.4%</span> this month</p></div>
+                    <div class="card"><div class="card-top"><span>New this month</span><div class="card-icon purple">＋</div></div><h2>124</h2><p>New registrations</p></div>
+                    <div class="card"><div class="card-top"><span>Repeat customers</span><div class="card-icon green">↻</div></div><h2>278</h2><p>32.6% of customers</p></div>
+                    <div class="card"><div class="card-top"><span>Average rating</span><div class="card-icon orange">★</div></div><h2>4.7/5</h2><p>From 326 reviews</p></div>
+                </div>
+                <div class="panel"><div class="panel-heading"><div><h3>Customer directory</h3><p>Example customer records · sample data</p></div></div>
+                    <div class="table-container"><table><thead><tr><th>Customer</th><th>Email</th><th>Joined</th><th>Orders</th><th>Total spent</th><th>Status</th></tr></thead><tbody>
+                    <tr><td>Rahul Kumar</td><td>rahul.k@example.com</td><td>12 Aug 2026</td><td>12</td><td>₹48,500</td><td><span class="status completed">Active</span></td></tr>
+                    <tr><td>Anjali Sharma</td><td>anjali.s@example.com</td><td>03 Sep 2026</td><td>8</td><td>₹32,800</td><td><span class="status completed">Active</span></td></tr>
+                    <tr><td>Vijay Kumar</td><td>vijay.k@example.com</td><td>19 Sep 2026</td><td>5</td><td>₹19,600</td><td><span class="status completed">Active</span></td></tr>
+                    <tr><td>Priya Menon</td><td>priya.m@example.com</td><td>02 Oct 2026</td><td>3</td><td>₹12,900</td><td><span class="status pending">New</span></td></tr>
+                    <tr><td>Arun Kumar</td><td>arun.k@example.com</td><td>11 Oct 2026</td><td>7</td><td>₹27,250</td><td><span class="status completed">Active</span></td></tr>
+                    </tbody></table></div>
+                </div>
+            </section>
+
+            <!-- Products page -->
+            <section class="dashboard-content app-page" data-view="products" hidden>
+                <div class="page-heading"><div><h2>Products</h2><p>Inventory overview and product catalogue.</p></div><button class="report-btn" type="button">＋ Add product</button></div>
+                <div class="summary-cards">
+                    <div class="card"><div class="card-top"><span>Total products</span><div class="card-icon blue">▧</div></div><h2>248</h2><p>Across 8 categories</p></div>
+                    <div class="card"><div class="card-top"><span>In stock</span><div class="card-icon green">✓</div></div><h2>216</h2><p>Available for sale</p></div>
+                    <div class="card"><div class="card-top"><span>Low stock</span><div class="card-icon orange">!</div></div><h2>18</h2><p>Need restocking</p></div>
+                    <div class="card"><div class="card-top"><span>Out of stock</span><div class="card-icon purple">×</div></div><h2>14</h2><p>Currently unavailable</p></div>
+                </div>
+                <div class="panel"><div class="panel-heading"><div><h3>Product inventory</h3><p>Example product records · sample data</p></div></div>
+                    <div class="table-container"><table><thead><tr><th>Product</th><th>SKU</th><th>Category</th><th>Price</th><th>Stock</th><th>Status</th></tr></thead><tbody>
+                    <tr><td>Wireless Headphones</td><td>WH-204</td><td>Electronics</td><td>₹1,499</td><td>84</td><td><span class="status completed">In stock</span></td></tr>
+                    <tr><td>Smart Watch</td><td>SW-118</td><td>Wearables</td><td>₹2,499</td><td>42</td><td><span class="status completed">In stock</span></td></tr>
+                    <tr><td>Bluetooth Speaker</td><td>BS-092</td><td>Audio</td><td>₹999</td><td>8</td><td><span class="status pending">Low stock</span></td></tr>
+                    <tr><td>USB-C Charger</td><td>UC-331</td><td>Accessories</td><td>₹599</td><td>0</td><td><span class="status cancelled">Out of stock</span></td></tr>
+                    <tr><td>Mechanical Keyboard</td><td>MK-407</td><td>Accessories</td><td>₹3,299</td><td>27</td><td><span class="status completed">In stock</span></td></tr>
+                    </tbody></table></div>
+                </div>
+            </section>
+
+            <!-- Settings page -->
+            <section class="dashboard-content app-page" data-view="settings" hidden>
+                <div class="page-heading"><div><h2>Settings</h2><p>Manage your store preferences and admin profile.</p></div></div>
+                <div class="settings-grid">
+                    <div class="panel"><div class="panel-heading"><div><h3>Store information</h3><p>Basic details shown to customers</p></div></div>
+                        <form class="mock-form">
+                            <label>Store name<input type="text" value="AdminPanel Store"></label>
+                            <label>Contact email<input type="email" value="support@adminpanel.demo"></label>
+                            <label>Phone number<input type="tel" value="+91 98765 43210"></label>
+                            <label>Currency<select><option>Indian Rupee (INR ₹)</option><option>US Dollar (USD $)</option></select></label>
+                            <button class="report-btn" type="button" onclick="alert('Demo only: settings are not saved.')">Save changes</button>
+                        </form>
+                    </div>
+                    <div class="panel"><div class="panel-heading"><div><h3>Preferences</h3><p>Demo notification controls</p></div></div>
+                        <div class="setting-option"><div><b>Email notifications</b><p>Receive order and payment updates</p></div><input type="checkbox" checked></div>
+                        <div class="setting-option"><div><b>Low-stock alerts</b><p>Get notified when stock is running low</p></div><input type="checkbox" checked></div>
+                        <div class="setting-option"><div><b>Weekly summary</b><p>Receive a weekly performance report</p></div><input type="checkbox"></div>
+                        <div class="setting-option"><div><b>Two-step verification</b><p>Extra protection for your account</p></div><input type="checkbox" checked></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Help Center page -->
+            <section class="dashboard-content app-page" data-view="help" hidden>
+                <div class="page-heading"><div><h2>Help Center</h2><p>Find answers and contact the support team.</p></div></div>
+                <div class="summary-cards">
+                    <div class="card"><div class="card-top"><span>Support availability</span><div class="card-icon green">✓</div></div><h2>24/7</h2><p>Demo support information</p></div>
+                    <div class="card"><div class="card-top"><span>Average response</span><div class="card-icon blue">◷</div></div><h2>2 hours</h2><p>Typical response time</p></div>
+                </div>
+                <div class="panel"><div class="panel-heading"><div><h3>Frequently asked questions</h3><p>Quick help for common tasks</p></div></div>
+                    <div class="faq-list">
+                        <details><summary>How can I track an order?</summary><p>Open the Orders page and find the order ID. Its current status is shown in the Status column.</p></details>
+                        <details><summary>How do I update product stock?</summary><p>Open Products, locate the item in the inventory table, and use the product management workflow. This demo currently displays sample records only.</p></details>
+                        <details><summary>Where can I view store performance?</summary><p>Use Dashboard for a quick summary and Analytics for traffic sources and product performance.</p></details>
+                        <details><summary>Can I change my store details?</summary><p>Open Settings to view the example store details and preference controls. Saving is simulated in this demo.</p></details>
+                    </div>
+                </div>
+                <div class="panel"><div class="panel-heading"><div><h3>Contact support</h3><p>Example support contact details</p></div></div><p class="support-line"><b>Email:</b> support@adminpanel.demo</p><p class="support-line"><b>Phone:</b> +91 98765 43210</p><p class="support-line"><b>Working hours:</b> 24 hours · demo information</p></div>
+            </section>
+
             <!-- Footer -->
             <footer class="footer">
                 <p>© 2026 AdminPanel. All rights reserved.</p>
@@ -318,5 +449,57 @@
             </footer>
         </main>
     </div>
+
+    <script>
+        const navLinks = document.querySelectorAll('.navigation a[data-page]');
+        const pageViews = document.querySelectorAll('.app-page');
+        const welcomeTitle = document.querySelector('.welcome h2');
+        const welcomeText = document.querySelector('.welcome p');
+
+        const pageCopy = {
+            dashboard: ['Dashboard Overview', "Welcome back! Here's what's happening today."],
+            analytics: ['Analytics Overview', 'Explore traffic, conversion and sales performance.'],
+            orders: ['Order Management', 'Review and manage your latest orders.'],
+            customers: ['Customer Management', 'View customer activity and purchase history.'],
+            products: ['Product Management', 'Monitor your catalogue and inventory levels.'],
+            settings: ['Settings', 'Update your store preferences and account details.'],
+            help: ['Help Center', 'Find answers to common questions and support details.']
+        };
+
+        function showPage(page) {
+            if (page === 'logout') {
+                alert('This is a demo dashboard. Logout is not connected to an account.');
+                return;
+            }
+
+            pageViews.forEach(view => {
+                view.hidden = view.dataset.view !== page;
+            });
+
+            navLinks.forEach(link => {
+                link.classList.toggle('active', link.dataset.page === page);
+            });
+
+            if (pageCopy[page]) {
+                welcomeTitle.textContent = pageCopy[page][0];
+                welcomeText.textContent = pageCopy[page][1];
+            }
+
+            history.replaceState(null, '', '#' + page);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', event => {
+                event.preventDefault();
+                showPage(link.dataset.page);
+            });
+        });
+
+        const initialPage = location.hash.replace('#', '');
+        if (pageCopy[initialPage]) showPage(initialPage);
+        else showPage('dashboard');
+    </script>
+
 </body>
 </html>
