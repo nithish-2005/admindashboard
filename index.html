@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">A</span>
+                <h2>Admin<span>Panel</span></h2>
+            </div>
+            <div class="menu-title">MAIN MENU</div>
+            <nav class="navigation">
+                <a href="#" class="active">
+                    <span>▦</span> Dashboard</a>
+                <a href="#">
+                    <span>▤</span> Analytics
+                </a>
+                <a href="#">
+                    <span>🛒</span> Orders
+                </a>
+                <a href="#">
+                    <span>♙</span> Customers
+                </a>
+                <a href="#">
+                    <span>▧</span> Products
+                </a>
+                <a href="#">
+                    <span>⚙</span> Settings
+                </a>
+            </nav>
+            <div class="menu-title">SUPPORT</div>
+            <nav class="navigation">
+                <a href="#">
+                    <span>?</span> Help Center
+                </a>
+                <a href="#">
+                    <span>↪</span> Logout
+                </a>
+            </nav>
+            <div class="sidebar-bottom">
+                <p>Admin Dashboard</p>
+                <small>Version 1.0.0</small>
+            </div>
+        </aside>
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="welcome">
+                    <h2>Dashboard Overview</h2>
+                    <p>Welcome back! Here's what's happening today.</p>
+                </div>
+                <div class="header-right">
+                    <div class="search-box">
+                        <span>⌕</span>
+                        <input type="text" placeholder="Search anything...">
+                    </div>
+                    <button class="notification">
+                        ♧
+                        <span class="notification-dot"></span>
+                    </button>
+                    <div class="profile">
+                        <img src="https://i.pravatar.cc/100?img=12" alt="Admin profile">
+                        <div class="profile-info">
+                            <h4>Admin User</h4>
+                            <p>Administrator</p>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <!-- Dashboard Content -->
+            <section class="dashboard-content">
+                <!-- Page Heading -->
+                <div class="page-heading">
+                    <div>
+                        <h2>Dashboard</h2>
+                        <p>Here's your business performance.</p>
+                    </div>
+                    <button class="report-btn">+ Download Report</button>
+                </div>
+                <!-- Summary Cards -->
+                <div class="summary-cards">
+                    <div class="card revenue">
+                        <div class="card-top">
+                            <span>Total Revenue</span>
+                            <div class="card-icon blue">₹</div>
+                        </div>
+                        <h2>₹4,52,500</h2>
+                        <p><span>↑ 12.5%</span> compared to last month</p>
+                    </div>
+                    <div class="card orders">
+                        <div class="card-top">
+                            <span>Total Orders</span>
+                            <div class="card-icon purple">▤</div>
+                        </div>
+                        <h2>1,250</h2>
+                        <p><span>↑ 8.2%</span> compared to last month</p>
+                    </div>
+                    <div class="card customers">
+                        <div class="card-top">
+                            <span>Total Customers</span>
+                            <div class="card-icon orange">♙</div>
+                        </div>
+                        <h2>850</h2>
+                        <p><span>↑ 5.4%</span> compared to last month</p>
+                    </div>
+                    <div class="card growth">
+                        <div class="card-top">
+                            <span>Total Growth</span>
+                            <div class="card-icon green">↗</div>
+                        </div>
+                        <h2>24.8%</h2>
+                        <p><span>↑ 3.6%</span> compared to last month</p>
+                    </div>
+                </div>
+                <!-- Middle Section -->
+                <div class="middle-section">
+                    <!-- Sales Statistics -->
+                    <div class="panel statistics">
+                        <div class="panel-heading">
+                            <div>
+                                <h3>Sales Statistics</h3>
+                                <p>Monthly sales performance</p>
+                            </div>
+                            <select>
+                                <option>Last 7 months</option>
+                                <option>Last 30 days</option>
+                                <option>This year</option>
+                            </select>
+                        </div>
+                        <div class="chart">
+                            <div class="chart-value">
+                                <span>₹50k</span>
+                                <span>₹40k</span>
+                                <span>₹30k</span>
+                                <span>₹20k</span>
+                                <span>₹10k</span>
+                            </div>
+                            <div class="chart-area">
+                                <div class="chart-lines">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                                <div class="bars">
+                                    <div class="bar-item">
+                                        <div class="bar" style="height: 45%"></div>
+                                        <small>Jan</small>
+                                    </div>
+                                    <div class="bar-item">
+                                        <div class="bar" style="height: 65%"></div>
+                                        <small>Feb</small>
+                                    </div>
+                                    <div class="bar-item">
+                                        <div class="bar" style="height: 50%"></div>
+                                        <small>Mar</small>
+                                    </div>
+                                    <div class="bar-item">
+                                        <div class="bar" style="height: 80%"></div>
+                                        <small>Apr</small>
+                                    </div>
+                                    <div class="bar-item">
+                                        <div class="bar" style="height: 60%"></div>
+                                        <small>May</small>
+                                    </div>
+                                    <div class="bar-item">
+                                        <div class="bar" style="height: 90%"></div>
+                                        <small>Jun</small>
+                                    </div>
+                                    <div class="bar-item">
+                                        <div class="bar" style="height: 72%"></div>
+                                        <small>Jul</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Activity Section -->
+                    <div class="panel activity">
+                        <div class="panel-heading">
+                            <div>
+                                <h3>Recent Activity</h3>
+                                <p>Latest updates</p>
+                            </div>
+                            <a href="#">View all</a>
+                        </div>
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <div class="activity-icon green-bg">✓</div>
+                                <div>
+                                    <h4>New order received</h4>
+                                    <p>Order #ORD1025 was placed.</p>
+                                    <small>10 minutes ago</small>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon blue-bg">♙</div>
+                                <div>
+                                    <h4>New customer joined</h4>
+                                    <p>Rahul created an account.</p>
+                                    <small>30 minutes ago</small>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon orange-bg">₹</div>
+                                <div>
+                                    <h4>Payment received</h4>
+                                    <p>₹12,500 payment completed.</p>
+                                    <small>1 hour ago</small>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon purple-bg">★</div>
+                                <div>
+                                    <h4>New review received</h4>
+                                    <p>A customer submitted a review.</p>
+                                    <small>2 hours ago</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Recent Transactions -->
+                <div class="panel transactions">
+                    <div class="panel-heading">
+                        <div>
+                            <h3>Recent Transactions</h3>
+                            <p>Latest customer orders</p>
+                        </div>
+                        <a href="#">View all orders →</a>
+                    </div>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Customer</th>
+                                    <th>Order ID</th>
+                                    <th>Date</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="customer">
+                                            <div class="customer-avatar avatar-blue">RK</div>
+                                            <span>Rahul Kumar</span>
+                                        </div>
+                                    </td>
+                                    <td>#ORD1025</td>
+                                    <td>04 Dec 2026</td>
+                                    <td>₹12,500</td>
+                                    <td><span class="status completed">Completed</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <div class="customer">
+                                            <div class="customer-avatar avatar-purple">AS</div>
+                                            <span>Anjali Sharma</span>
+                                        </div>
+                                    </td>
+                                    <td>#ORD1024</td>
+                                    <td>03 Dec 2026</td>
+                                    <td>₹8,200</td>
+                                    <td><span class="status pending">Pending</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <div class="customer">
+                                            <div class="customer-avatar avatar-orange">VK</div>
+                                            <span>Vijay Kumar</span>
+                                        </div>
+                                    </td>
+                                    <td>#ORD1023</td>
+                                    <td>03 Dec 2026</td>
+                                    <td>₹5,600</td>
+                                    <td><span class="status completed">Completed</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <div class="customer">
+                                            <div class="customer-avatar avatar-green">PM</div>
+                                            <span>Priya Menon</span>
+                                        </div>
+                                    </td>
+                                    <td>#ORD1022</td>
+                                    <td>02 Dec 2026</td>
+                                    <td>₹3,900</td>
+                                    <td><span class="status cancelled">Cancelled</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <div class="customer">
+                                            <div class="customer-avatar avatar-pink">AK</div>
+                                            <span>Arun Kumar</span>
+                                        </div>
+                                    </td>
+                                    <td>#ORD1021</td>
+                                    <td>01 Dec 2026</td>
+                                    <td>₹9,750</td>
+                                    <td><span class="status completed">Completed</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+            <!-- Footer -->
+            <footer class="footer">
+                <p>© 2026 AdminPanel. All rights reserved.</p>
+                <p>Connected to the world</p>
+            </footer>
+        </main>
+    </div>
+</body>
+</html>
